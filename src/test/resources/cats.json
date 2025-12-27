@@ -1,0 +1,27 @@
+  {
+    "id": 1,
+    "name": "Мурзик",
+    "age": 3,
+    "color": "серый",
+    "breed": "британская",
+    "weight": 4.5,
+    "vaccinated": true
+  },
+  {
+    "id": 2,
+    "name": "Василиса",
+    "age": 5,
+    "color": "рыжий",
+    "breed": "мейн-кун",
+    "weight": 6.2,
+    "vaccinated": false
+  },
+  {
+    "id": 3,
+    "name": "Соня",
+    "age": 2,
+    "color": "черно-белый",
+    "breed": "сиамская",
+    "weight": 3.8,
+    "vaccinated": false
+  }
